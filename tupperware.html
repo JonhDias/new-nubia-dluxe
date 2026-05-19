@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Tupperware</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-container">
+      <h1 class="logo">Núbia D’Luxe</h1>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="cosmeticos.html" class="active">Cosméticos</a>
+        <a href="perfumaria.html">Perfumaria</a>
+        <a href="tupperware.html">Tupperware</a>
+        <button class="cart-btn" onclick="toggleCart()">🛒 Carrinho</button>
+      </nav>
+    </div>
+  </header>
+
+  <h2 class="Tupperware">Tupperware</h2>
+
+  <section class="produtos">
+    <!-- Tupper Caixa Simone Mendes 1,1L -->
+    <div class="product-card">
+      <img src="./assets/products/tupperware/Tupper_Caixa_Simone_mendes_1,1L.png" alt="Tupper Caixa Simone Mendes 1,1L">
+      <h3>Tupper Caixa Simone Mendes 1,1L</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Tupper Caixa Simone Mendes 1,1L</strong> É um encontro de legados que prova que o vardadeiro sucesso é
+        aquele que inspira e cria memórias de geração para geração.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Tupper Caixa Simone Mendes 1,1L', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Tupper Caixa Essences -->
+    <div class="product-card">
+      <img src="./assets/products/tupperware/Kit_Tupper_Caixa_Essences.png" alt="Kit Tupper Caixa Essences">
+      <h3>Kit Tupper Caixa Essences</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Kit Tupper Caixa Essences</strong> O essencial protegido com carinho o vardadeiro sucesso é
+        aquele que inspira e cria memórias de geração para geração.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Kit Tupper Caixa Essences', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Garrafa Ecológica Tupper Plus 310ml -->
+    <div class="product-card">
+      <img src="./assets/products/tupperware/Garrafa_Eco_Tupper_Plus_310ml.png" alt="Garrafa Ecológica Tupper Plus 310ml">
+      <h3>Garrafa Ecológica Tupper Plus 310ml</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Garrafa Ecológica Tupper Plus 310 ml</strong> Sempre com você para um estilo de vida saudável, positiva e consciente.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Garrafa Ecológica Tupper Plus 310ml', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Garrafa Ecológica Tupper Plus 500 ml -->
+    <div class="product-card">
+      <img src="./assets/products/tupperware/Garrafa_Eco_Tupper_Plus_500ml.png" alt="Garrafa Ecológica Tupper Plus 500ml">
+      <h3>Garrafa Ecológica Tupper Plus 500 ml</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Garrafa Ecológica Tupper Plus Pink Blush 500 ml</strong> Cores que dão água na boca, imagine uma garrafa com cor de doce... irresistivél até para olhar.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Garrafa Ecológica Tupper Plus 500 ml', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Garrafa Ecológica Tupper Plus 1L -->
+    <div class="product-card">
+      <img src="./assets/products/tupperware/Garrafa_Eco_Tupper_Plus_1L.png" alt="Garrafa Ecológica Tupper Plus 1L">
+      <h3>Garrafa Ecológica Tupper Plus 1L</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Garrafa Ecológica Tupper Plus Rosa 1L</strong> Atitude que vai junto para você, e para todo mundo, inspirar confiança com o original.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Garrafa Ecológica Tupper Plus 1L', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- Garrafa  Com Bico Tubarão 470 ml -->
+    <div class="product-card">
+      <img src="./assets/products/tupperware/Garrafa_Com_Bico_Tubarão_470ml.png" alt="Garrafa Com Bico Tubarão 470 ml">
+      <h3>Garrafa Com Bico Tubarão 470 ml</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Garrafa Com Bico Tubarão 470 ml</strong> Criatividade,cor e diversão para acompanhar a energia dos pequenos na melhor hora do dia.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Garrafa Com Bico Tubarão 470 ml', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Garrafa Eco Kids 350ml e 300ml -->
+    <div class="product-card">
+      <img src="./assets/products/tupperware/Garrafa_Eco_Kids.png" alt="Garrafa Eco Kids 350ml e 300ml">
+      <h3>Garrafa Eco Kids 350ml e 300ml</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Garrafa Eco Kids 350ml e 300ml</strong> Companheiros de sabores e descobertas, transforme cada lanche em uma brincadeira cheia de magia e diversão.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Garrafa Eco Kids 350ml e 300ml', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Elysee -->
+    <div class="product-card">
+      <img src="./assets/products/elysee.jpeg" alt="Elysee">
+      <h3>Elysee</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Luxuoso e intenso.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 79,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Elysee', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Linda -->
+    <div class="product-card">
+      <img src="./assets/products/linda.jpeg" alt="Linda">
+      <h3>Linda</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Linda', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Malbec -->
+    <div class="product-card">
+      <img src="./assets/products/malbec-hidra.jpeg" alt="Malbec">
+      <h3>Malbec</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Amadeirado e sofisticado.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 99,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Malbec', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Quasar -->
+    <div class="product-card">
+      <img src="./assets/products/quasar-classic.jpeg" alt="Quasar">
+      <h3>Quasar</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Fresco e energético.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 69,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Quasar', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Peonia -->
+    <div class="product-card">
+      <img src="./assets/products/peonia-214.jpeg" alt="Peonia">
+      <h3>Peonia</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Feminino e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 89,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Peonia', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Lilly -->
+    <div class="product-card">
+      <img src="./assets/products/lily-perfum.jpeg" alt="Lilly">
+      <h3>Lilly</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Floral e delicado.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Lilly', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- 214 -->
+    <div class="product-card">
+      <img src="./assets/products/214.jpeg" alt="214">
+      <h3>214</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Doce e envolvente.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 69,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('214', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- 214 Perfume -->
+
+    <div class="product-card">
+      <img src="./assets/products/214-perfum.jpeg" alt="214-perfum">
+      <h3>214 Perfume</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('214 Perfume', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Coffee Perfume -->
+    <div class="product-card">
+      <img src="./assets/products/coffee-perfum.jpeg" alt="Coffee Perfume">
+      <h3>Coffee Perfume</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Coffee Perfume', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Coffee -->
+    <div class="product-card">
+      <img src="./assets/products/coffee.jpeg" alt="Coffee">
+      <h3>Coffee</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Coffee', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Eudora -->
+    <div class="product-card">
+      <img src="./assets/products/eudora.jpeg" alt="Eudora">
+      <h3>Eudora</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Eudora', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Floratta -->
+    <div class="product-card">
+      <img src="./assets/products/floratta-kit.jpeg" alt="Kit Floratta">
+      <h3>Kit Floratta</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Floratta', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Her Code -->
+    <div class="product-card">
+      <img src="./assets/products/her-code.jpeg" alt="Her Code">
+      <h3>Her Code</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Her Code', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Her Code -->
+    <div class="product-card">
+      <img src="./assets/products/kit-hercode.jpeg" alt="Kit Her Code">
+      <h3>Kit Her Code</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Her Code', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Hidra -->
+    <div class="product-card">
+      <img src="./assets/products/kit-hidra.jpeg" alt="Kit Hidra">
+      <h3>Kit Hidra</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Hidra', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Liz -->
+    <div class="product-card">
+      <img src="./assets/products/kit-perfum-fem.jpeg" alt="Kit Liz">
+      <h3>Kit Liz</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Liz', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Malbec -->
+    <div class="product-card">
+      <img src="./assets/products/malbec-kit.jpeg" alt="Malbec Kit">
+      <h3>Kit Malbec</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Malbec', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Quasar -->
+    <div class="product-card">
+      <img src="./assets/products/quasar-kit.jpeg" alt="Kit Quasar">
+      <h3>Kit Quasar</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Quasar', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+  </section>
+
+  <div class="cart" id="cart">
+    <div class="cart-header">
+      <h3>Carrinho</h3>
+      <button onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p>Total: R$ <span id="total">0.00</span></p>
+      <button class="clear-cart" onclick="clearCart()">Limpar carrinho</button>
+      <button class="checkout" onclick="finalizarCompra()">Finalizar compra</button>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-col">
+      <h4>Atendimento</h4>
+      <a href="https://wa.me/5577988313761">📞 WhatsApp: (77) 98831-3761</a>
+      <a href="mailto:nubiasantos.almeida@hotmail.com">📧 Email: nubiasantos.almeida@hotmail.com</a>
+      <a href="https://www.instagram.com/nubia.007/">📷 Instagram: @nubia.007</a>
+      <p>🕒 Seg a Dom: 9h às 18h</p>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Núbia D’Luxe — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5577988313761" class="whatsapp-float" target="_blank">
+    <span class="whatsapp-text">Posso ajudar?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 32 32" fill="#fff">
+      <path
+        d="M16 .3C7.2.3.1 7.4.1 16.1c0 2.8.7 5.5 2.1 7.9L.2 32l8.2-2.1c2.3 1.3 4.9 2 7.6 2 8.8 0 15.9-7.1 15.9-15.9S24.8.3 16 .3zm0 29c-2.4 0-4.7-.6-6.8-1.8l-.5-.3-4.9 1.3 1.3-4.8-.3-.5C3.5 20.9 3 18.5 3 16.1 3 8.8 8.9 2.9 16.2 2.9S29.3 8.8 29.3 16.1 23.3 29.3 16 29.3zm7.7-9.1c-.4-.2-2.3-1.1-2.7-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.6-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.6.2-.2.3-.4.4-.6.1-.2 0-.4 0-.6-.1-.2-.9-2.2-1.2-3-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3s1.2 3.6 1.4 3.9c.2.3 2.3 3.6 5.6 5 3.3 1.4 3.3.9 3.9.8.6-.1 2-1 2.3-2 .3-1 .3-1.9.2-2.1-.1-.2-.4-.3-.8-.5z" />
+    </svg>
+  </a>
+
+
+  <script src="app.js"></script>
+</body>
+
+</html>

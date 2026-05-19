@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Perfumaria | Núbia D’Luxe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-container">
+      <h1 class="logo">Núbia D’Luxe</h1>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="cosmeticos.html" class="active">Cosméticos</a>
+        <div class="dropdown">
+          <a href="perfumaria.html">Perfumaria</a>
+          <div class="dropdown-menu">
+            <a href="perfumaria.html#kits-perfumaria">Kits Perfumaria</a>
+          </div>
+        </div>
+        <a href="tupperware.html">Tupperware</a>
+        <button class="cart-btn" onclick="toggleCart()">🛒 Carrinho</button>
+      </nav>
+    </div>
+  </header>
+
+  <h2 class="Perfumaria">Perfumaria</h2>
+
+  <section class="produtos">
+
+    <!-- Accordes -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/accordes.jpeg" alt="Accordes">
+      <h3>Accordes</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Accordes</strong> a fragrância foi criada para representar
+          elegância
+          e personalidade. O perfume combina flores nobres com notas de madeira e especiarias, resultando em um aroma
+          feminino intenso e refinado.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 229,90</span>
+      </div>
+      <button onclick="addToCart('Accordes', 229.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Imensi Infinite -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/imensi-infinite-conceitual.avif" alt="Imensi Infinite">
+      <h3>Imensi Infinite</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Imensi Infinite</strong> com nova embalagem e mesma fragrância
+          masculina inesquecível
+          e ideal para o homem sedutor e marcante.Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 229,90</div>
+        <span class="price-value">Por: R$ 209,90</span>
+      </div>
+      <button onclick="addToCart('Imensi Infinite', 209.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Arbo Tradicional -->
+    <div class="product-card">
+      <p class="product-ordered">Produto para pedido!</p>
+      <img src="./assets/products/perfumes/arbo.jpeg" alt="Arbo">
+      <h3>Arbo</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Arbo Tradicional</strong> a fragrância pertence à família Fougère
+          Fresco, que mistura notas cítricas com elementos naturais e verdes. O destaque é o frescor da menta com notas
+          verdes e sândalo, criando um cheiro revigorante e masculino.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 189,90</div>
+        <span class="price-value">Por: R$ 169,90</span>
+      </div>
+      <button onclick="addToCart('Arbo Tradicional', 169.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Boti Baby Lua -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/boti-baby.jpeg" alt="Boti Baby Lua">
+      <h3>Boti Baby Lua</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Boti Baby Lua</strong> A maioria das colônias da linha tem cheiro
+          de floral suave com musk, lembrando o tradicional <b>“cheirinho de bebê”.</b></p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 119,90</div>
+        <span class="price-value">Por: R$ 93,90</span>
+      </div>
+      <button onclick="addToCart('Boti Baby Lua', 93.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Celebre -->
+    <div class="product-card">
+      <img src="./assets/products/celebre.jpeg" alt="Celebre">
+      <h3>Celebre + Loção Hidratante</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Elegante e atemporal.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 149,90</div>
+        <span class="price-value">Por: R$ 119,99</span>
+      </div>
+      <button onclick="addToCart('Celebre + Loção Hidratante', 119.99)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Egeo Choco -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/egeo-femini.jpeg" alt="Egeo Feminine">
+      <h3>Egeo Choco</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Egeo Choco</strong> Ele mistura notas doces de chocolate com frutas
+          e baunilha, criando um perfume divertido e envolvente. A proposta é lembrar um <b>“abraço chocolatudo”</b>,
+          com sensação aconchegante e alegre.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 189,90</div>
+        <span class="price-value">Por: R$ 159,90</span>
+      </div>
+      <button onclick="addToCart('Egeo Choco', 159.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Elysee -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/elysee.jpeg" alt="Elysée">
+      <h3>Elysée</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Elysée</strong> a fragrância combina frutas delicadas, flores
+          nobres
+          e madeiras sofisticadas, criando um perfume feminino intenso e refinado. Por ser <b>Eau de Parfum</b>, possui
+          maior
+          concentração de essência, o que ajuda a durar mais na pele.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 339,90</div>
+        <span class="price-value">Por: R$ 309,90</span>
+      </div>
+      <button onclick="addToCart('Elysée', 309.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Linda Felicidade -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/linda.jpeg" alt="Linda">
+      <h3>Linda Felicidade</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Linda Felicidade</strong> ele mistura frutas, flores e notas doces,
+          criando um perfume feminino alegre e envolvente. O destaque fica para a combinação de frutas vermelhas, limão
+          e um fundo doce de baunilha e caramelo.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 229,90</div>
+        <span class="price-value">Por: R$ 199,90</span>
+      </div>
+      <button onclick="addToCart('Linda Felicidade', 199.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Quasar Classic -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/quasar-classic.jpeg" alt="Quasar">
+      <h3>Quasar Classic</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Quasar Classic</strong> é a fragrância para o homem que busca
+          energia e vitalidade. Com notas clássicas de frescor, combinadas com Bergamota, Limão e Mandarina, e um
+          intenso fundo amadeirado, Quasar Classic é um clássico da perfumaria brasileira, perfeito para todas as
+          ocasiões.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 194,90</div>
+        <span class="price-value">Por: R$ 174,90</span>
+      </div>
+      <button onclick="addToCart('Quasar Classic', 174.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Peonia Apricot -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/peonia-214.jpeg" alt="Peonia">
+      <h3>Pêonia Apricot</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Pêonia Apricot</strong> é ideal para mulheres de personalidade
+          única que querem ser notadas sem grandes cerimônias.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Pêonia Apricot', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Leau de Lily  -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/lily-perfum.jpeg" alt="Lilly">
+      <h3>Leau De Lily</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Leau De Lily</strong> Fragrância feminina com toque de frescor e
+          delicadeza para a assinatura floral de Lily, ideal para o dia.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 239,90</div>
+        <span class="price-value">Por: R$ 209,90</span>
+      </div>
+      <button onclick="addToCart('Leau De Lily', 209.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- 214 Verano En Firenze -->
+
+    <div class="product-card">
+      <img src="./assets/products/perfumes/214-perfum.jpeg" alt="214-perfum">
+      <h3>214 Verano En Firenze</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>214 Verano En Firenze</strong> A fragrância do Eau de Parfum foi
+          inspirada na perfumaria internacional e viajou até a cidade de Florença, na Itália, para a festa de San
+          Giovanni: uma comemoração que celebra o amor e o dia mais longo do verão italiano.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('214 Verano En Firenze', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Coffee Man Duo -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/coffee-perfum.jpeg" alt="Coffee Perfume">
+      <h3>Coffee Man Duo</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>O Coffee Man Duo</strong> é a prova de que os opostos podem criar
+          uma mistura irresistível! Café au Cream, que traz a força do café misturada com a cremosidade do licor e o
+          frescor de especiarias com o calor do Âmbar.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 209,90</span>
+      </div>
+      <button onclick="addToCart('Coffee Man Duo', 209.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Coffee Woman Unique -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/coffee-unique-02.avif" alt="Coffee Woman Unique">
+      <h3>Coffee Woman Unique</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Coffee Woman Unique</strong> é uma fragrância clássica e marcante,
+          que combina notas de café com elementos florais, criando uma experiência sensorial única.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 209,90</span>
+      </div>
+      <button onclick="addToCart('Coffee Woman Unique', 209.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Eudora Golden -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/eudora-eau-de-parfum-golden-75ml.avif" alt="Eudora Golden">
+      <h3>Eudora Golden</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Eudora Golden</strong>Um Chypre Gourmand denso e sofisticado para
+          potencializar o brilho único de cada mulher.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 234,90</span>
+      </div>
+      <button onclick="addToCart('Eudora Golden', 234.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Her Code -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/her-code.jpeg" alt="Her Code">
+      <h3>Her Code</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Her Code Eua De Parfum</strong> te incentiva a se libertar e buscar
+          o seu próprio prazer. Fragrância sensual, quente e viciante, desperta uma vontade incontrolável de conectar-se
+          consigo mesma.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 269,90</div>
+        <span class="price-value">Por: R$ 239,90</span>
+      </div>
+      <button onclick="addToCart('Her Code', 239.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Linda Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/linda-perfum.jpeg" alt="Linda Perfume">
+      <h3>Linda Tradicional</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Linda Tradicional</strong> A fragrância feminina traz o brilho e a
+          alegria das notas frutais, a delicadeza do buquê floral e tem a personalidade e potência de um fundo
+          amadeirado. Combinados, todos esses compostos foram uma fragrância inconfundível.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 209,90</div>
+        <span class="price-value">Por: R$ 199,90</span>
+      </div>
+      <button onclick="addToCart('Linda Tradicional', 199.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kissme Please -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Perfume Kissme Please.png" alt="Kissme Please">
+      <h3>Kissme Please</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O<strong> Perfume Kiss Me Please</strong> é inspirado em mulheres
+          provocantes, ousadas e seguras de si, Kiss Me Please te convida a conhecer o irresistível poder da maçã da
+          sedução.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 159,90</div>
+        <span class="price-value">Por: R$ 119,90</span>
+      </div>
+      <button onclick="addToCart('Kissme Please', 119.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Coffee Woman Duo -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/73613_coffeewoman_duo_segredinhos-preview.avif" alt="Coffee Woman Duo">
+      <h3>Coffee Woman Duo</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">As notas delicadas e cremosas do Leite harmonizam com o contraste e amargor
+          do Café.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Coffee Woman Duo', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- 214 Golden Gardenia -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/BOTICA-214-EDP-GOLDEN-GARDENIA.avif" alt="214 Golden Gardenia">
+      <h3>214 Golden Gardenia</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>214 Golden Gardenia</strong> é uma fragrância sensual e marcante,
+          que esbanja feminilidade e personalidade na intensidade certa para seus dias.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('214 Golden Gardenia', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- 214 Fiji Paradise -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/botica-214-fiji-paradise-edp-perfume-masculino.avif" alt="214 Fiji Paradise">
+      <h3>214 Fiji Paradise</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>214 Fiji Paradise</strong> é uma fragrância sensual e marcante,
+          que esbanja feminilidade e personalidade na intensidade certa para seus dias.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('214 Fiji Paradise', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Coffe Woman Seducation -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Coffee_Woman_Seduction_Desodorante_Colonia_4.avif"
+        alt="Coffee Woman Seduction">
+      <h3>Coffee Woman Seduction</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Coffee Woman Seduction</strong> busca referências no café,
+          apresentando uma curvatura semelhante a de seus grãos, com cor vibrante e intensa para te acompanhar todos os
+          dias.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Coffee Woman Seduction', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Egeo Dolce -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/egeo_dolce.avif" alt="Egeo Dolce">
+      <h3>Egeo Dolce</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Egeo Dolce</strong> traz a mesma doçura que você já conhece em uma
+          nova embalagem jovial, colorida e cheia de personalidade!</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Egeo Dolce', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Egeo Vanilla Vibe -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/egeo_vanillavibe.avif" alt="Egeo Vanilla Vibe">
+      <h3>Egeo Vanilla Vibe</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Egeo Vanilla Vibe</strong> que é perfeita para você provocar e
+          despertar sentidos, viver experiências novas e aproveitar o melhor do momento.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Egeo Vanilla Vibe', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Egeo Choc High -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Egeo-choc-high.avif" alt="Egeo Choc High">
+      <h3>Egeo Choc High</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Egeo Choc High</strong> é a escolha versátil para o dia a dia, que
+          une uma concentração equilibrada de fragrância similar ao eau de toilette com ingredientes de alta qualidade.
+        </p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Egeo Choc High', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Essencial Oud -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/essencial-oud.jpg" alt="Essencial Oud">
+      <h3>Essencial Oud</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Essencial Oud</strong> é uma fragrância intensa e envolvente que
+          combina o mistério e a riqueza do oud, madeira mais nobre do mundo, com a sensualidade da copaíba.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Essencial Oud', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Essencial Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/essencial-tradicional.webp" alt="Essencial Tradicional">
+      <h3>Essencial Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Essencial Tradicional</strong> é a expressão máxima da elegância e
+          força. com notas intensas e marcantes, traduz o poder e a sofisticação do homem moderno.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Essencial Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kaiak Aero -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Kaiak-Aero.jpg" alt="Kaiak Aero">
+      <h3>Kaiak Aero</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Kaiak Aero</strong> traz uma perfumação moderna e inusitada. uma
+          linha inspirada no borrifar das águas marítimas varridas pelo vento. suas fragrâncias proporcionam uma
+          explosão olfativa ao mesmo tempo fresca e revigorante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Kaiak Aero', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kaiak Aventura -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Kaiak-Aventura.jpg" alt="Kaiak Aventura">
+      <h3>Kaiak Aventura</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Kaiak Aventura Masculino </strong>é vibrante como as águas que
+          percorrem a terra. combina o frescor cítrico e vibrante da bergamota com notas de musk e madeiras cremosas.
+        </p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Kaiak Aventura', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kaiak Clássico -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Kaiak-Classico.webp" alt="Kaiak Clássico">
+      <h3>Kaiak Classico</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Kaiak Clássico</strong> aromático aquoso moderado com notas de
+          bergamota, mandarina e pinho</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Kaiak Clássico', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kaiak Extremo -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Kaiak-Extremo.jpg" alt="Kaiak Extremo">
+      <h3>Kaiak Extremo</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Kaiak Extremo</strong> combina frescor aquático com notas
+          amadeiradas e aromáticas, transmitindo uma sensação de força, liberdade e adrenalina.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Kaiak Extremo', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kaiak Ultra -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Kaiak-Ultra.jpg" alt="Kaiak Ultra">
+      <h3>Kaiak Ultra</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Kaiak Ultra</strong> traz um choque de frescor aquático com toque
+          aromático e amadeirado, criando uma fragrância vibrante e energética. É um perfume que transmite sensação de
+          limpeza, movimento e liberdade.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Kaiak Ultra', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Malbec Antitranspirante Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Malbec-antitranspirante-tradicional.png"
+        alt="Malbec Antitranspirante Tradicional">
+      <h3>Malbec Antitranspirante Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Malbec Antitranspirante Tradicional</strong>é um desodorante
+          masculino inspirado na fragrância clássica da linha Malbec. Ele combina proteção contra suor e odor com o
+          aroma amadeirado marcante característico da marca.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Malbec Antitranspirante Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Portinari Memórias -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/portinari-memorias-desodorante.avif" alt="Portinari Memórias">
+      <h3>Portinari Memórias</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Portinari Memórias</strong>A fragrância mistura notas frescas e
+          aromáticas com especiarias e madeiras, criando um perfume masculino clássico, elegante e confortável.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Portinari Memórias', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Absoluto -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Natura-Homem-Absoluto.jpg" alt="Natura Homem Absoluto">
+      <h3>Natura Homem Absoluto</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Natura Homem Absoluto</strong> combina frescor frutado e cítrico
+          com notas aromáticas e madeiras profundas, criando um perfume equilibrado entre frescor e intensidade. Ele foi
+          pensado para homens que querem deixar presença e elegância no ambiente</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Absoluto', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Cor Agio -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/natura-homem-cor.agio.jpg" alt="Natura Homem Cor Agio">
+      <h3>Natura Homem Cor Agio</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Natura Homem Cor Agio</strong> Esse perfume mistura especiarias
+          frescas com madeiras quentes, criando um contraste entre frescor e profundidade. A fragrância utiliza
+          ingredientes da biodiversidade brasileira, como copaíba e cumaru, que dão um toque quente e elegante ao
+          perfume.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Cor Agio', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Especiarias -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Natura-Homem-Especiarias.jpg" alt="Natura Homem Especiarias">
+      <h3>Natura Homem Especiarias</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Natura Homem Especiarias</strong> combina notas cítricas
+          refrescantes com um coração cheio de especiarias, resultando em um perfume masculino equilibrado entre frescor
+          e intensidade. O fundo amadeirado dá profundidade e elegância à fragrância, tornando-a versátil para várias
+          ocasiões.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Especiarias', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Essence -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Natura-Homem-Essence.jpg" alt="Natura Homem Essence">
+      <h3>Natura Homem Essence</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Natura Homem Essence</strong> A fragrância mistura frescor cítrico
+          no início com especiarias quentes e um fundo amadeirado profundo, criando um perfume equilibrado entre
+          elegância e intensidade. É muito usado para ambientes profissionais, eventos ou saídas à noite.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Essence', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Meninos -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Natura-Homem-Meninos.jpg" alt="Natura Homem Meninos">
+      <h3>Natura Homem Meninos</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Natura Homem Meninos</strong> cEssa fragrância mistura especiarias
+          frescas com notas frutadas e madeiras quentes, criando um perfume equilibrado entre frescor e masculinidade. É
+          muito usado para trabalho, encontros ou uso diário.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Meninos', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Sagaz -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Natura-Homem-Sagaz.jpg" alt="Natura Homem Sagaz">
+      <h3>Natura Homem Sagaz</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Natura Homem Sagaz</strong> Essa fragrância combina madeiras
+          quentes, especiarias e um leve toque licoroso de cumaru, ingrediente da biodiversidade brasileira. O resultado
+          é um perfume envolvente e moderno, indicado para homens que gostam de aromas marcantes.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Sagaz', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Natura-homem-tradicional.jpg" alt="Natura Homem Tradicional">
+      <h3>Natura Homem Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Natura Homem Tradicional</strong> combina notas frescas com um
+          fundo amadeirado, trazendo uma sensação de masculinidade e sofisticação.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Natura Homem Dom -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Natura-Homen-Dom.jpg" alt="Natura Homem Dom">
+      <h3>Natura Homem Dom</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>O Natura Homem Dom</strong> foi criado para representar liderança,
+          presença e confiança. Ele combina notas quentes, amadeiradas e levemente adocicadas, criando um cheiro forte e
+          elegante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Natura Homem Dom', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Floratta Flores Secretas -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/floratta-flores-secretas-desodorante-colonia-03.avif"
+        alt="Floratta Flores Secretas">
+      <h3>Floratta Flores Secretas</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Floratta Flores Secretas</strong> Ele é inspirado nas flores
+          escondidas dentro do figo, trazendo uma mistura de notas frutadas e florais que deixam o perfume feminino e
+          envolvente.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Floratta Flores Secretas', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Floratta Rosa Bouquet -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/floratta-rosa-bouquet-desodorante-colonia-02.avif"
+        alt="Floratta Rosa Bouquet">
+      <h3>Floratta Rosa Bouquet</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Floratta Rosa Bouquet</strong> Ele traz uma combinação moderna de
+          rosas com notas frutadas e amadeiradas, criando um perfume feminino elegante e fresco para o dia a dia.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Floratta Rosa Bouquet', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Floratta Rose -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/FLORATTA-ROSE_COLONIA_FRONTAL_1.avif" alt="Floratta Rose">
+      <h3>Floratta Rose</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Floratta Rose</strong> O Floratta Rose foi criado para transmitir
+          leveza, romantismo e feminilidade, com um buquê de flores equilibrado por notas frutadas e um fundo suave
+          amadeirado.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Floratta Rose', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Glamour Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/GLAMOUR-DES-COL-75ml-tradicional.avif" alt="Glamour Tradicional">
+      <h3>Glamour Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Glamour tradicional</strong> O Glamour combina notas florais com um
+          toque adocicado e levemente amadeirado, criando um perfume marcante e envolvente.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Glamour Tadicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Glamour Fever -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/GLAMOUR-DES-COL-FEVER-75ml.avif" alt="Glamour Fever">
+      <h3>Glamour Fever</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Glamour fever</strong> A fragrância pertence à família oriental
+          amadeirada, trazendo um aroma envolvente inspirado na elegância e no estilo ousado. Um dos destaques é o
+          acorde da <b>Orquídea Pink Leopard</b>, que dá um toque floral exótico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Glamour Fever', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Glamour Myriad -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/GLAMOUR-DES-COL-MYRIAD.avif" alt="Glamour Myriad">
+      <h3>Glamour Myriad</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Glamour Myriad</strong> A fragrância tem um estilo floriental
+          gourmand, combinando notas frutadas e florais com um fundo ambarado e amadeirado, criando um perfume
+          envolvente e feminino.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Glamour Myriad', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Impression In Black -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/Impression-Edp-In-Black-100ml-V2_E49579_CONCEITO2.avif"
+        alt="Impression In Black">
+      <h3>Impression In Black</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Impression In Black</strong> Esse perfume combina especiarias,
+          couro, madeira e um leve toque adocicado, criando uma fragrância masculina forte e refinada. É muito usado por
+          quem gosta de perfumes mais elegantes e noturnos.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Impression In Black', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Liz Aura -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/liz-aura-desodorante-colonia-05.avif" alt="Liz Aura">
+      <h3>Liz Aura</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Liz Aura</strong> O perfume mistura frutas, flores e madeiras com
+          bastante destaque para baunilha e íris, criando um aroma feminino sofisticado e levemente doce. A fragrância
+          foi criada pela perfumista <s>Emilie Coppermann.</s></p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Liz Aura', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Malbec Legend Black -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/malbec-legend-black-desodorante-colonia-03.avif" alt="Malbec Legend Black">
+      <h3>Malbec Legend Black</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Malbec Legend Black</strong> A fragrância mistura especiarias,
+          madeiras e notas resinosas, com um acorde especial inspirado na uva Neroamaro, que traz um toque licoroso e
+          profundo ao perfume. Isso cria um aroma masculino marcante, elegante e sedutor.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Malbec Legend Black', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Malbec Tradicional -->
+    <div class="product-card">
+      <img src="assets\products\perfumes\malbec-tradicional-02.avif" alt="Malbec Tradicional">
+      <h3>Malbec Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Malbec Tradicional</strong> é um perfume masculino intenso e
+          sofisticado, criado para homens que gostam de deixar presença por onde passam. A fragrância mistura notas
+          frescas e especiadas com um fundo amadeirado forte e elegante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 209,90</span>
+      </div>
+      <button onclick="addToCart('Malbec Tradicional', 209.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- Rose Eau Parfum -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/rose-eau-de-parfum.avif" alt="Rose Eau Parfum">
+      <h3>Rose Eau Parfum</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Rose Eau Parfum</strong>A fragrância pertence à família floriental
+          amadeirada, trazendo uma mistura equilibrada de frutas, flores e madeiras. O resultado é um perfume feminino
+          elegante, levemente doce e com toque refinado.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('Rose Eau Parfum', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+
+    <!-- The Blend Tradicional -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/THE-BLEND-Trandicional_Segredinho.avif" alt="The Blend Tradicional">
+      <h3>The Blend Tradicional</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>The Blend Tradicional</strong>A fragrância usa um óleo essencial
+          exclusivo produzido com quatro especiarias naturais — cravo, canela, pimenta-preta e noz-moscada — destiladas
+          em um alambique de cobre. Esse blend de especiarias cria um aroma masculino quente e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 259,90</div>
+        <span class="price-value">Por: R$ 224,90</span>
+      </div>
+      <button onclick="addToCart('The Blend Tradicional', 224.9)">Adicionar ao carrinho</button>
+    </div>
+
+  </section>
+
+  <h2 id="kits-perfumaria">Kits Perfumaria</h2>
+
+  <section class="produtos">
+
+    <!-- Kit Egeo Blue -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/egeo-kit.jpeg" alt="Egeo Kit">
+      <h3>Kit Egeo Blue</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>Kit Egeo Blue</strong> tem um aroma oriental amadeirado,
+          jovem e marcante, com mistura de notas frescas, especiarias e um fundo levemente doce de baunilha.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 189,99</div>
+        <span class="price-value">Por: R$ 159,99</span>
+      </div>
+      <button onclick="addToCart('Kit Egeo Blue', 159.99)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Malbec + Sabonete -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/malbec-hidra.jpeg" alt="Malbec">
+      <h3>Kit Malbec + Sabonete</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description"><strong>O kit Malbec com sabonete</strong> da marca O Boticário é um
+          conjunto masculino muito usado para presente. Ele combina o perfume Malbec com produtos de cuidado corporal da
+          mesma fragrância.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 99,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Malbec + Sabonete', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Floratta -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/floratta-kit.jpeg" alt="Kit Floratta">
+      <h3>Kit Floratta</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O<strong> Kit Floratta Red </strong> é ideal para presentear quem não abre
+          mão de uma fragrância frutal em itens de autocuidado que fazem toda a diferença no dia a dia. Versátil, vem
+          com uma caixa de presente para você montar e tornar essa data especial inesquecível.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 209,90</div>
+        <span class="price-value">Por: R$ 189,90</span>
+      </div>
+      <button onclick="addToCart('Kit Floratta', 189.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Her Code -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/kit-hercode.jpeg" alt="Kit Her Code">
+      <h3>Kit Her Code</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O<strong> Kit Presente Natal Her Code Touch</strong> vem com o óleo de
+          massagem corporal e a eau de parfum, para a sua pessoa especial se envolver na fragrância marcante e
+          sofisticada de Her Code Touch. Ambos os itens vêm embalados em uma caixa de presente especial. Um presente de
+          natal feminino memorável.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 299,90</div>
+        <span class="price-value">Por: R$ 179,90</span>
+      </div>
+      <button onclick="addToCart('Kit Her Code', 179.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Malbec -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/malbec-kit.jpeg" alt="Malbec Kit">
+      <h3>Kit Presente Natal Malbec (4 intens)</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O<strong> Kit Presente Natal Malbec</strong> é para criar memórias com quem
+          ama a clássica fragrância masculina do Boticário, Malbec. Completo, entrega limpeza, hidratação e perfumação
+          do corpo durante o dia todo. Os 4 itens vêm guardados em uma caixa de presente sofisticada, assim como a
+          linha. Um clássico dos presentes de natal para homem, para criar memórias que duram.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Malbec', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <!-- Kit Quasar -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/quasar-kit.jpeg" alt="Kit Quasar">
+      <h3>Kit Quasar</h3>
+      <span class="badge promo">Promoção</span>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O<strong> Kit Natal Quasar Deep Blue</strong> é puro frescor intenso e puro
+          cuidado. São dois itens da linha, desodorante colônia e body spray, embalados em uma caixa de presente
+          especial. Uma ideia de presente para homem memorável.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Quasar', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="cart" id="cart">
+      <div class="cart-header">
+        <h3>Carrinho</h3>
+        <button onclick="toggleCart()">✕</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <p>Total: R$ <span id="total">0.00</span></p>
+        <button class="clear-cart" onclick="clearCart()">Limpar carrinho</button>
+        <button class="checkout" onclick="finalizarCompra()">Finalizar compra</button>
+      </div>
+    </div>
+
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-col">
+      <h4>Atendimento</h4>
+      <a href="https://wa.me/5577988313761">📞 WhatsApp: (77) 98831-3761</a>
+      <a href="mailto:nubiasantos.almeida@hotmail.com">📧 Email: nubiasantos.almeida@hotmail.com</a>
+      <a href="https://www.instagram.com/nubia.007/">📷 Instagram: @nubia.007</a>
+      <p>🕒 Seg a Dom: 9h às 18h</p>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Núbia D’Luxe — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5577988313761" class="whatsapp-float" target="_blank">
+    <span class="whatsapp-text">Posso ajudar?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 32 32" fill="#fff">
+      <path
+        d="M16 .3C7.2.3.1 7.4.1 16.1c0 2.8.7 5.5 2.1 7.9L.2 32l8.2-2.1c2.3 1.3 4.9 2 7.6 2 8.8 0 15.9-7.1 15.9-15.9S24.8.3 16 .3zm0 29c-2.4 0-4.7-.6-6.8-1.8l-.5-.3-4.9 1.3 1.3-4.8-.3-.5C3.5 20.9 3 18.5 3 16.1 3 8.8 8.9 2.9 16.2 2.9S29.3 8.8 29.3 16.1 23.3 29.3 16 29.3zm7.7-9.1c-.4-.2-2.3-1.1-2.7-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.6-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.6.2-.2.3-.4.4-.6.1-.2 0-.4 0-.6-.1-.2-.9-2.2-1.2-3-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3s1.2 3.6 1.4 3.9c.2.3 2.3 3.6 5.6 5 3.3 1.4 3.3.9 3.9.8.6-.1 2-1 2.3-2 .3-1 .3-1.9.2-2.1-.1-.2-.4-.3-.8-.5z" />
+    </svg>
+  </a>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cosméticos | Núbia D’Luxe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-container">
+      <h1 class="logo">Núbia D’Luxe</h1>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="cosmeticos.html" class="active">Cosméticos</a>
+        <a href="perfumaria.html">Perfumaria</a>
+        <a href="tupperware.html">Tupperware</a>
+        <button class="cart-btn" onclick="toggleCart()">🛒 Carrinho</button>
+      </nav>
+    </div>
+  </header>
+
+  <h2 class="title">Cosméticos</h2>
+
+  <section class="produtos">
+    <div class="product-card">
+      <img src="./assets/products/kits/Creme de pentear + Loção Chic.png" alt="Creme de pentear + Loção Chic">
+      <h3>Combo Siàge Revela Os Cachos Creme Para Pentear 500g + Chic Chérie Loção Corporal 150ml</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Creme Para Pentear Siàge Revela Os Cachos é ideal para cabelos ondulados,
+          cacheados, crespos ou em transição, reconhecendo os pontos de torção do fio. Sua fórmula com Elastina e
+          Manteiga de Karité garante alta definição, força, elasticidade e 3x menos frizz.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 139,90</div>
+        <span class="price-value">Por: R$ 115,98</span>
+      </div>
+      <button
+        onclick="addToCart('Combo Siàge Revela Os Cachos Creme Para Pentear 500g + Chic Chérie Loção Corporal 150ml', 115.98)">Adicionar
+        ao carrinho</button>
+    </div>
+
+    <!-- Kit Hidratante -->
+    <div class="product-card">
+      <img src="./assets/products/kits/Kit Hair-plastia Siàge.png" alt="Kit Hidratante">
+      <h3>Kit Hidra</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Perfume clássico e marcante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,90</div>
+        <span class="price-value">Por: R$ 39,90</span>
+      </div>
+      <button onclick="addToCart('Kit Hidratante', 39.9)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/cosmeticos/Creme de pentear Siàge.png" alt="Creme de pentear Siàge">
+      <h3>Creme Para Pentear Siàge Revela Os Cachos 500g</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Creme Para Pentear Siàge Revela Os Cachos é um tratamento ideal para
+          cabelos cacheados:ondulados, crespos e em transição. Possui fórmula inteligente que reconhece os pontos de
+          torção do fio, fornecendo cachos maravilhosos!</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 89,90</div>
+        <span class="price-value">Por: R$ 67,99</span>
+      </div>
+      <button onclick="addToCart('Creme Para Pentear Siàge Revela Os Cachos 500g', 67.99)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/cosmeticos/Hidratante Diva.png" alt="Hidratante Diva">
+      <h3>Loção Hidratante Desodorante Colônia Corporal Diva 200ml</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Com a fragância surpreendente de Diva, a loção é ideal para hidratar e
+          perfumar a pele, deixando-a macia.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 54,90</div>
+        <span class="price-value">Por: R$ 32,90</span>
+      </div>
+      <button onclick="addToCart('Loção Hidratante Desodorante Colônia Corporal Diva 200ml', 32.90)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/kits/Kit Hair Cica Therapy.png" alt="Kit Hair Cica Therapy">
+      <h3>Combo Siàge Cica-Therapy: Shampoo 400ml + Condicionador 400ml</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Combo Siàge Cica-Therapy traz um ritual de tratamento básico para incluir
+          na sua rotina e manter seus cabelos bem cuidados. Com shampoo e condicionador da linha, este combo proporciona
+          higiene enquanto trata seus fios.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 164,98</div>
+        <span class="price-value">Por: R$ 134,98</span>
+      </div>
+      <button onclick="addToCart('Combo Siàge Cica-Therapy: Shampoo 400ml + Condicionador 400ml', 134.98)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/kits/Combo-match-ciência-das-curvas-boticario.webp" alt="Combo Match Ciência das Curvas">
+      <h3>Combo Siàge Hair Plastia Shampoo + Máscara + Condicionador</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Siàge Hair-Plastia é a nova linha de tratamento para cabelos de Eudora que
+          usa o melhor da tecnologia para promover uma verdadeira plástica nos fios corrigindo lesões e fazendo uma
+          hidratação tridimensional com todo o cuidado que o seu cabelo precisa.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 197,97</div>
+        <span class="price-value">Por: R$ 167,97</span>
+      </div>
+      <button onclick="addToCart('Combo Siàge Hair Plastia Shampoo + Máscara + Condicionador', 167.97)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/Loção chic.png" alt="Loção chic">
+      <h3>Loção Desodorante Hidratante Corporal 200ml</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">A Loção Desodorante Hidratante Corporal Chic entrega fragrância e
+          hidratação por até 24 horas para a pele.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 69,90</div>
+        <span class="price-value">Por: R$ 49,99</span>
+      </div>
+      <button onclick="addToCart('Loção Desodorante Hidratante Corporal 200ml', 49.99)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/chic retro.png" alt="Chic retro">
+      <h3>Loção Desodorante Hidratante Corporal Retrô 200ml</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">A Loção Hidratante Desodorante Corporal Chic Retrô entrega hidratação e
+          fragrância suave para sua pele.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 69,99</div>
+        <span class="price-value">Por: R$ 49,99</span>
+      </div>
+      <button onclick="addToCart('Loção Desodorante Hidratante Corporal Retrô 200ml', 49.99)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/Cuide-se bem uva.png" alt="Kit Cuide-se Bem Cachos de Uva">
+      <h3>Combo Cuide-se Bem Cachos de Uva:
+        Shampoo 270ml + Condicionador 250ml
+        +Creme Para Pentear 300ml</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+        <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Combo Cuide-se Bem Cachos de Uva traz ingredientes queridinhos em
+          produtos desenvolvidos especialmente para você cuidar bem dos seus cabelos no dia-a-dia, com muita leveza e um
+          cheirinho delicioso de uva!</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 125,90</div>
+        <span class="price-value">Por: R$ 96,70</span>
+      </div>
+      <button onclick="addToCart('Combo Cuide-se Bem Cachos de Uva', 96.70)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/Máscara seladora Siàge.png" alt="Máscara seladora Siàge">
+      <h3>Máscara Capilar Liso Intenso 250g</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">A Máscara Capilar Siàge Liso Intenso proporciona um liso alinhado e
+          hidratado com poderosa ação seladora.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 99,90</div>
+        <span class="price-value">Por: R$ 72,99</span>
+      </div>
+      <button onclick="addToCart('Máscara Capilar Liso Intenso 250g', 72.99)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/pós barba Pulse.png" alt="Pós barba Pulse">
+      <h3>Eudora Pulse
+        Balm Pós-Barba Action 75g</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+        <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Balm Pós-Barba Eudora Pulse Action entrega um produto cheio de hidratação
+          e perfumação para a rotina.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 69,99</div>
+        <span class="price-value">Por: R$ 49,99</span>
+      </div>
+      <button onclick="addToCart('Eudora Pulse Balm Pós-Barba Action 75g', 49.99)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/pós-barba club6.png" alt="Pós barba Club 6">
+      <h3>Club 6
+        Balm Pós-Barba 75g</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+        <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">A loção pós-barba de Club 6, além de hidratar a pele, possui um efeito
+          calmante e suavizante para sua pele.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 59,99</div>
+        <span class="price-value">Por: R$ 44,90</span>
+      </div>
+      <button onclick="addToCart('Club 6 Balm Pós-Barba 75g', 44.90)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/instance creme.png" alt="Instance Creme">
+      <h3>Isntance
+        Creme Perfumado para Mãos Cereja e Amêndoas 30g</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+        <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Creme Perfumado para Mãos Instance Cereja e Amêndoas oferece uma
+          fragrância delicada e duradoura para suas mãos.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 19,99</div>
+        <span class="price-value">Por: R$ 15,90</span>
+      </div>
+      <button onclick="addToCart('Isntance Creme Perfumado para Mãos Cereja e Amêndoas 30g', 15.90)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/Kit Siage intenso.png" alt="Kit Siage intenso">
+      <h3>Combo Siàge Liso Intenso:
+        Shampoo 250ml + Condicionador 200ml + Leave-in Capilar 100ml</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Em três produtos, o Combo Siàge Liso
+          Intenso entrega fios alinhados, sem
+          frizz e livre de pontas duplas.
+        </p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 152,98</div>
+        <span class="price-value">Por: R$ 147,98</span>
+      </div>
+      <button onclick="addToCart('Combo Siàge Liso Intenso', 147.98)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/hidratante.jpeg" alt="Hidratante Spa">
+      <h3>Creme Perfumado
+        Desodorante Nativa SPA
+        Orquídea Lumière 400ml
+      </h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Creme Perfumado Desodorante Nativa SPA Orquidea Lumière proporciona uma
+          hidratação
+          profunda, deixando a sua pele ultra macia e radiante, além de uma perfumação marcante que dura
+          a noite toda. </p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 106,90</div>
+        <span class="price-value">Por: R$ 86,90</span>
+      </div>
+      <button onclick="addToCart('Creme Perfumado Desodorante Nativa SPA Orquídea Lumière 400ml', 86.90)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/dr.botica.jpeg" alt="214">
+      <h3>Dr Botica
+        Creme de Pentear Dr.Botica Poção Tira Nó 150g</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">O Creme de Pentear Dr.Botica Poção Tira Nó desembaraça todo o cabelinho do
+          seu pequeno em um só instante.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 69,90</div>
+        <span class="price-value">Por: R$ 49,90</span>
+      </div>
+      <button onclick="addToCart('Dr Botica Creme de Pentear Dr.Botica Poção Tira Nó 150g', 49.90)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/kit-cream.jpeg" alt="Kit Lily hidratante + sabonete">
+      <h3>Kit Lily hidratante + sabonete</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Um kit especial com a clássica
+          sofísticação de Lily em 2 itens que entregam limpeza e hidratação para a sua pele.</p>
+        </p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 107,80</div>
+        <span class="price-value">Por: R$ 59,90</span>
+      </div>
+      <button onclick="addToCart('Kit Lily hidratante + sabonete', 59.90)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/kit-demilk.jpeg" alt="Kit DeMilk">
+      <h3>Cuide-se bem
+        Kit Presente Natal Cuide-Se Bem Deleite (4 itens)</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Com quatro itens da fragrância de
+          sucesso Cuide-se Bem Deleite, para
+          encantar com uma lembrança especial.
+        </p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 180,60</div>
+        <span class="price-value">Por: R$ 134,99</span>
+      </div>
+      <button onclick="addToCart('Kit Presente Natal Cuide-Se Bem Deleite (4 itens)', 134.90)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/kit-hidra.jpeg" alt="Kit Cuide-se Bem Hidra">
+      <p class="product-ordered">Produto para pedido!</p>
+      <h3>Cuide-se bem
+        Kit Presente Natal Cuide-Se Bem Pessegura (4 itens)</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Hidratação, perfumação e cuidados com a pele do corpo inteiro com um
+          cheirinho de pêssego inesquecível.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 189,60</div>
+        <span class="price-value">Por: R$ 118,90</span>
+      </div>
+      <button onclick="addToCart('Kit Presente Natal Cuide-Se Bem Pessegura (4 itens)', 118.90)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/lily-cream.jpeg" alt="Eudora">
+      <h3>Lily
+        Creme Acetinado Hidratante Desodorante Corporal 250g</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Seu hidratante preferido em nova textura e embalagem sofisticada, para
+          envolver sua pele todos os dias.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 184,90</div>
+        <span class="price-value">Por: R$ 144,90</span>
+      </div>
+      <button onclick="addToCart('Lily Creme Acetinado Hidratante Desodorante Corporal 250g', 144.90)">Adicionar ao
+        carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/lily+sabonete.png" alt="Kit Floratta">
+      <p class="product-ordered">Produto para pedido!</p>
+      <h3>Combo L'eau de Lily Soleil:
+        Creme Acetinado Corporal
+        200g + Sabonetes Em Barra
+        Perfumados 2x90g</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Combo com combinação luxuosa para a pele: Sabonete Lily e Creme Acetinado
+          com 48h de hidratação intensa.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 174,80</div>
+        <span class="price-value">Por: R$ 159,80</span>
+      </div>
+      <button onclick="addToCart('Combo L eau de Lily Soleil creme + Sabonete', 159.80)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/kit cuide-se bem.png" alt="Kit Cuide-se Bem Amoruda">
+      <p class="product-ordered">Produto para pedido!</p>
+      <h3>Combo Cuide-se Bem Amoruda:
+        Loção Corporal 400ml + Sabonetes Em Barra 2x80g</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Pele limpa, hidratada e perfumada com Cuide-se Bem Amoruda!
+          Cheirinho inspirado na Amora para os seus dias.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 98,80</div>
+        <span class="price-value">Por: R$ 69,80</span>
+      </div>
+      <button onclick="addToCart('Kit Cuide-se Bem Amoruda', 69.80)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/Nativa Spa ameixa.png" alt="Kit Nativa Spa Ameixa">
+      <p class="product-ordered">Produto para pedido!</p>
+      <h3>Nativa SPA
+        Kit Presente Especial Nativa Spa Ameixa (3 itens)</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Com uma embalagem especial e a fragrância deliciosa da ameixa,
+          para presentear com carinho em forma de cuidado.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 129,90</div>
+        <span class="price-value">Por: R$ 110,90</span>
+      </div>
+      <button onclick="addToCart('Kit Nativa Spa Ameixa', 110.90)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/Serum facial.png" alt="Sérum facial">
+      <h3>Botik
+        Sérum Facial de Alta Potência Retinol Puro 15ml</h3>
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Sérum formulado com Retinol Puro e Tecnologia Suíça que
+          ajuda a reduzir rugas e sinais de envelhecimento.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 199,90</div>
+        <span class="price-value">Por: R$ 174,90</span>
+      </div>
+      <button onclick="addToCart('Botik Sérum Facial Retinol Puro', 87.50)">Adicionar ao carrinho</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/products/Nutrição capilar.png" alt="Máscara capilar">
+      <h3>Máscara Capilar Match 
+        Nutrição Regeneradora 250g</h3>
+      <p class="product-ordered">Produto para pedido!</p>
+        <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">Com óleos fortalecedores + fito 
+          adaptógenos, fortalece e nutre os
+        fios em uma fórmula especial.</p>
+      </div>
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 89,50</div>
+        <span class="price-value">Por: R$ 67,90</span>
+      </div>
+      <button onclick="addToCart('Máscara Capilar Match Nutrição Regeneradora 250g', 67.90)">Adicionar ao carrinho</button>
+    </div>
+
+
+  </section>
+
+  <div class="cart" id="cart">
+    <div class="cart-header">
+      <h3>Carrinho</h3>
+      <button onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p>Total: R$ <span id="total">0.00</span></p>
+      <button class="clear-cart" onclick="clearCart()">Limpar carrinho</button>
+      <button class="checkout" onclick="finalizarCompra()">Finalizar compra</button>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-col">
+      <h4>Atendimento</h4>
+      <a href="https://wa.me/5577988313761">📞 WhatsApp: (77) 98831-3761</a>
+      <a href="mailto:nubiasantos.almeida@hotmail.com">📧 Email: nubiasantos.almeida@hotmail.com</a>
+      <a href="https://www.instagram.com/nubia.007/">📷 Instagram: @nubia.007</a>
+      <p>🕒 Seg a Dom: 9h às 18h</p>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Núbia D’Luxe — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5577988313761" class="whatsapp-float" target="_blank">
+    <span class="whatsapp-text">Posso ajudar?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 32 32" fill="#fff">
+      <path
+        d="M16 .3C7.2.3.1 7.4.1 16.1c0 2.8.7 5.5 2.1 7.9L.2 32l8.2-2.1c2.3 1.3 4.9 2 7.6 2 8.8 0 15.9-7.1 15.9-15.9S24.8.3 16 .3zm0 29c-2.4 0-4.7-.6-6.8-1.8l-.5-.3-4.9 1.3 1.3-4.8-.3-.5C3.5 20.9 3 18.5 3 16.1 3 8.8 8.9 2.9 16.2 2.9S29.3 8.8 29.3 16.1 23.3 29.3 16 29.3zm7.7-9.1c-.4-.2-2.3-1.1-2.7-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.6-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.6.2-.2.3-.4.4-.6.1-.2 0-.4 0-.6-.1-.2-.9-2.2-1.2-3-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3s1.2 3.6 1.4 3.9c.2.3 2.3 3.6 5.6 5 3.3 1.4 3.3.9 3.9.8.6-.1 2-1 2.3-2 .3-1 .3-1.9.2-2.1-.1-.2-.4-.3-.8-.5z" />
+    </svg>
+  </a>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

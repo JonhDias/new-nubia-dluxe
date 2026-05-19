@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Finalizar Compra | Núbia D’Luxe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-container">
+    <h1 class="logo">Núbia D’Luxe</h1>
+    <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="cosmeticos.html">Cosméticos</a>
+            <a href="perfumaria.html">Perfumaria</a>
+            <a href="tupperware.html">Tupperware</a>
+        </nav>
+  </div>
+</header>
+
+<section class="checkout">
+  <h2>Finalizar Compra</h2>
+
+  <form id="checkoutForm">
+    
+    <!-- DADOS DO CLIENTE -->
+    <h3>Dados do Cliente</h3>
+    <input type="text"  id="nome" placeholder="Nome completo" required>
+    <input type="tel"   id="telefone"  placeholder="Telefone / WhatsApp" required>
+    <input type="email" id="email" placeholder="E-mail" required>
+
+    <!--TIPO DE PEDIDO-->
+    <h3>Tipo de Pedido</h3>
+    <select id="tipoEntrega" required>
+      <option value="">Selecione</option>
+      <option value="entrega">Entrega</option>
+      <option value="retirada">Retirada no local</option>
+    </select>
+
+    <!-- ENDEREÇO -->
+
+    <div id="enderecoBox">
+      <h3>Endereço de Entrega</h3>
+        <input type="text" id="rua" placeholder="Rua">
+        <input type="text" id="numero" placeholder="Número">
+        <input type="text" id="bairro" placeholder="Bairro">
+        <input type="text" id="cidade" placeholder="Cidade">
+        <input type="text" id="cep" placeholder="CEP">
+    </div>
+    <!-- PAGAMENTO -->
+    <h3>Forma de Pagamento</h3>
+    <select id="pagamento" required>
+      <option value="">Selecione</option>
+      <option>PIX</option>
+      <option>Cartão de Crédito</option>
+      <option>Cartão de Débito</option>
+      <option>Presencial</option>
+    </select>
+
+    <button type="submit">Confirmar Pedido</button>
+  </form>
+</section>
+
+<script src="checkout.js"></script>
+</body>
+</html>

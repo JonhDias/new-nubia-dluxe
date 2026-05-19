@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Núbia D'Luxe</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-container">
+      <h1 class="logo">Núbia D’Luxe</h1>
+      <nav class="menu">
+        <a href="cosmeticos.html">Cosméticos</a>
+        <a href="perfumaria.html">Perfumaria</a>
+        <a href="tupperware.html">Tupperware</a>
+        <button class="cart-btn" onclick="toggleCart()">🛒 Carrinho</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner">
+
+  <button class="arrow left" onclick="prevSlide()">❮</button>
+
+  <div class="banner-text">
+    <h2 class="oferta">Ofertas especiais</h2>
+    <p>Produtos selecionados com preços irresistíveis</p>
+    <button class="btn-banner" onclick="addBannerItem()">
+      Comprar agora
+    </button>
+  </div>
+
+  <div class="banner-imgs">
+    <img src="./assets/products/cosmeticos/instance creme.png"
+     class="slide active"
+     data-name="Instance Creme"
+     data-price="279.9">
+
+    <img src="./assets/products/kits/Kit batom+kissme please.png" 
+    class="slide"
+    data-name="Kit Batom + Kissme Please"
+    data-price="89.9">
+
+    <img src="./assets/products/perfumes/214-perfum.jpeg" 
+    class="slide"
+    data-name="214 Perfum"
+    data-price="199.9">
+  </div>
+
+  <button class="arrow right" onclick="nextSlide()">❯</button>
+
+</section>
+
+<!-- MEU BANNER HTML ANTIGO
+  <section class="banner">
+    <div class="banner-text">
+      <h2 class="oferta">Ofertas especiais</h2>
+      <p>Produtos selecionados com preços irresistíveis</p>
+      <button class="btn-banner" onclick="addToCart('Kit-Malbec', 59.9)">Comprar agora</button>
+    </div>
+    <div class="banner-imgs">
+    <img src="./assets/products/cosmeticos/instance creme.png" alt="Instance Creme">
+    <img src="./assets/products/kits/Kit batom+kissme please.png" alt="Kit Batom + Kissme Please">
+    <img src="./assets/products/perfumes/214-perfum.jpeg" alt="214 Perfum">
+  </div>
+  </section>
+-->
+  <h2 class="destaque">Destaques</h2>
+
+  <section class="produtos">
+
+    <!-- PRODUTO 1 -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/arbo.jpeg" alt="Arbo">
+      <h3>Perfume Arbo</h3>
+
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">
+          Perfume Arbo com alta fixação e fragrância marcante.
+        </p>
+      </div>
+
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 219,99</div>
+        <div class="item-price-value">
+          <span class="price-value">Por: R$ 189,90</span>
+        </div>
+      </div>
+
+      <button onclick="addToCart('Arbo', 189.9)">
+        Adicionar ao carrinho
+      </button>
+    </div>
+
+    <!-- PRODUTO 2 -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/kit-egeo.jpeg" alt="Kit Egeo">
+      <h3>Kit Egeo</h3>
+
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">
+          Kit Egeo com fragrância envolvente e sofisticada.
+        </p>
+      </div>
+
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 159,90</div>
+        <div class="item-price-value">
+          <span class="price-value">Por: R$ 139,90</span>
+        </div>
+      </div>
+
+      <button onclick="addToCart('Kit Egeo', 139.9)">
+        Adicionar ao carrinho
+      </button>
+    </div>
+
+    <!-- PRODUTO 3 -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/linda-perfum.jpeg" alt="Perfume Linda">
+      <h3>Perfume Linda</h3>
+
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">
+          Perfume feminino delicado, marcante e elegante.
+        </p>
+      </div>
+
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 239,90</div>
+        <div class="item-price-value">
+          <span class="price-value">Por: R$ 209,90</span>
+        </div>
+      </div>
+
+      <button onclick="addToCart('Perfume Linda', 209.9)">
+        Adicionar ao carrinho
+      </button>
+    </div>
+
+    <!-- PRODUTO 4 -->
+    <div class="product-card">
+      <img src="./assets/products/perfumes/her-code.jpeg" alt="Perfume Her-Code">
+      <h3>Perfume Her-Code</h3>
+
+      <div class="showcase-item-wrapper">
+        <p class="showcase-item-description">
+          Perfume Her-Code com aroma intenso e sedutor.
+        </p>
+      </div>
+
+      <div class="item-price-group">
+        <div class="item-price-max">De: R$ 244,90</div>
+        <div class="item-price-value">
+          <span class="price-value">Por: R$ 199,90</span>
+        </div>
+      </div>
+
+      <button onclick="addToCart('Perfume Her-Code', 199.9)">
+        Adicionar ao carrinho
+      </button>
+    </div>
+
+  </section>
+
+
+  <section class="pagamentos">
+    <h2>Formas de pagamento</h2>
+    <div class="pay-icons">
+      <span>PIX ❖</span>
+      <span>Crédito 💳</span>
+      <span>Débito 💳</span>
+      <span>Presencial 🏠</span>
+    </div>
+  </section>
+
+
+  <!-- CARRINHO -->
+  <div class="cart" id="cart">
+    <div class="cart-header">
+      <h3>Carrinho</h3>
+      <button onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p>Total: R$ <span id="total">0.00</span></p>
+      <button class="clear-cart" onclick="clearCart()">Limpar carrinho</button>
+      <button class="checkout" onclick="finalizarCompra()">Finalizar compra</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-col">
+      <h4>Atendimento</h4>
+      <a href="https://wa.me/5577988313761">📞 WhatsApp: (77) 98831-3761</a>
+      <a href="mailto:nubiasantos.almeida@hotmail.com">📧 Email: nubiasantos.almeida@hotmail.com</a>
+      <a href="https://www.instagram.com/nubia.007/">📷 Instagram: @nubia.007</a>
+      <p>🕒 Seg a Dom: 9h às 18h</p>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Núbia D’Luxe — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5577988313761" class="whatsapp-float" target="_blank">
+    <span class="whatsapp-text">Posso ajudar?</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 32 32" fill="#fff">
+      <path
+        d="M16 .3C7.2.3.1 7.4.1 16.1c0 2.8.7 5.5 2.1 7.9L.2 32l8.2-2.1c2.3 1.3 4.9 2 7.6 2 8.8 0 15.9-7.1 15.9-15.9S24.8.3 16 .3zm0 29c-2.4 0-4.7-.6-6.8-1.8l-.5-.3-4.9 1.3 1.3-4.8-.3-.5C3.5 20.9 3 18.5 3 16.1 3 8.8 8.9 2.9 16.2 2.9S29.3 8.8 29.3 16.1 23.3 29.3 16 29.3zm7.7-9.1c-.4-.2-2.3-1.1-2.7-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.6-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.6.2-.2.3-.4.4-.6.1-.2 0-.4 0-.6-.1-.2-.9-2.2-1.2-3-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3s1.2 3.6 1.4 3.9c.2.3 2.3 3.6 5.6 5 3.3 1.4 3.3.9 3.9.8.6-.1 2-1 2.3-2 .3-1 .3-1.9.2-2.1-.1-.2-.4-.3-.8-.5z" />
+    </svg>
+  </a>
+
+
+
+  <script src="app.js"></script>
+</body>
+
+</html>
